@@ -51,7 +51,7 @@ def plain(text: str) -> str:
 
 def nav_html(current: str) -> str:
     current_group = "concepts" if current.startswith("concept-") else current
-    groups = [("Background", [("index", "Overview"), (None, "Articulated objects"),
+    groups = [("Background", [("index", "Overview"),
                ("concepts", "Core concepts"), ("evaluation", "Other evaluation methods")]),
               ("Code", [("installation", "Installation"), ("quickstart", "Quickstart"),
                ("api", "API reference"), ("cli", "Command-line usage")])]
@@ -59,12 +59,8 @@ def nav_html(current: str) -> str:
     for label, items in groups:
         lines.append(f'<div class="nav-group"><h2 class="nav-group-title">{label}</h2>')
         for slug, text in items:
-            if slug is None:
-                # The future webbook has no URL or content yet.
-                lines.append(f'<span class="nav-placeholder" aria-disabled="true">{text}</span>')
-            else:
-                active = ' class="active" aria-current="page"' if slug == current_group else ''
-                lines.append(f'<a{active} href="{slug}.html">{text}</a>')
+            active = ' class="active" aria-current="page"' if slug == current_group else ''
+            lines.append(f'<a{active} href="{slug}.html">{text}</a>')
         lines.append('</div>')
     return "\n".join(lines)
 
