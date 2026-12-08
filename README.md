@@ -13,10 +13,10 @@
 </p>
 
 <p align="center">
-  <a href="https://heyumeng.com/ArticulateArena-web/"><img src="https://img.shields.io/badge/Website-Project_Page-5B8DB8?style=flat" alt="Website"></a>
-  <a href="https://arxiv.org/abs/2609.33931"><img src="https://img.shields.io/badge/arXiv-2609.33931-b31b1b?style=flat&amp;logo=arxiv" alt="arXiv"></a>
-  <a href="https://github.com/YumengHe/ArticulateArena"><img src="https://img.shields.io/badge/GitHub-Code-555555?style=flat&amp;logo=github" alt="Code"></a>
-  <a href="https://heyumeng.com/ArticulateArena-web/docs/index.html"><img src="https://img.shields.io/badge/Documentation-Read-5B8DB8?style=flat" alt="Documentation"></a>
+  <a href="https://heyumeng.com/ArticulateArena-web/"><img src="static/images/badges/website.svg" alt="Website"></a>
+  <a href="https://arxiv.org/abs/2609.33931"><img src="static/images/badges/arxiv.svg" alt="arXiv"></a>
+  <a href="https://github.com/YumengHe/ArticulateArena"><img src="static/images/badges/code.svg" alt="Code"></a>
+  <a href="https://heyumeng.com/ArticulateArena-web/docs/index.html"><img src="static/images/badges/docs.svg" alt="Documentation"></a>
 </p>
 
 ![ArticulateArena pipeline: represent URDF joints as endpoint twists, compare predicted and reference motion, and handle continuous joints.](static/images/pipeline.png)
